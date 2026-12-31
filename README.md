@@ -69,5 +69,7 @@ Wiputra, R. (2026), Mendeley Data v2, https://data.mendeley.com/datasets/z2bvd5r
 
 ## Pernyataan penggunaan AI
 
-Kami menggunakan Claude Code (Claude Opus 5.6) untuk membuat draf kode, notebook, dokumen, slide, poster, video, dan teks rekomendasi LLM. Narasi video memakai suara sintetis Microsoft Andika. Rinciannya di `ai_log.csv`.
-Status pemeriksaan tiap bagian ada di kolom `verifikasi` pada berkas yang sama.
+Kerangka dan draf awal proyek ini (kode, notebook, dokumen, slide, poster, video, dan teks rekomendasi LLM) dibuat
+dengan bantuan Claude Code (Claude Opus 5.6). Narasi video memakai suara sintetis Microsoft Andika. Revisi dan
+pengembangan selanjutnya kami kerjakan sendiri dan tercatat di riwayat commit. Rincian penggunaan AI dan status
+pemeriksaannya ada di `ai_log.csv`.

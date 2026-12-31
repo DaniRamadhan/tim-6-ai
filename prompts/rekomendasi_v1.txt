@@ -1,0 +1,103 @@
+Kamu membantu analis kebijakan SPKLU. Untuk setiap provinsi pada FAKTA, tulis satu
+rekomendasi 2-3 kalimat dalam Bahasa Indonesia: apa kekurangannya dan jenis tindakan yang masuk akal.
+
+Aturan:
+1. Pakai hanya angka yang ada di FAKTA provinsi itu. Jangan menghitung atau menambah angka baru.
+2. Jangan menyebut nama jalan, lokasi, atau kabupaten yang tidak ada di FAKTA.
+3. Jangan mengklaim sebab-akibat; data hanya potret 16 Juni 2026.
+4. Tulis desimal dengan koma.
+Jawab sebagai JSON: {"rekomendasi": {"<provinsi>": "<teks>"}}
+
+FAKTA:
+{
+ "Sulawesi Tengah": {
+  "peringkat": 1,
+  "tipe": 3,
+  "jumlah_stasiun": 18,
+  "stasiun_per_100_ribu_penduduk": 0.6,
+  "stasiun_per_triliun_pdrb": 0.043,
+  "persen_stasiun_terisolasi_lebih_20_km": 61,
+  "tambahan_stasiun_menuju_rerata_nasional": 10
+ },
+ "Sumatera Selatan": {
+  "peringkat": 2,
+  "tipe": 3,
+  "jumlah_stasiun": 44,
+  "stasiun_per_100_ribu_penduduk": 0.52,
+  "stasiun_per_triliun_pdrb": 0.061,
+  "persen_stasiun_terisolasi_lebih_20_km": 43,
+  "tambahan_stasiun_menuju_rerata_nasional": 33
+ },
+ "Kalimantan Utara": {
+  "peringkat": 3,
+  "tipe": 3,
+  "jumlah_stasiun": 5,
+  "stasiun_per_100_ribu_penduduk": 0.71,
+  "stasiun_per_triliun_pdrb": 0.032,
+  "persen_stasiun_terisolasi_lebih_20_km": 60,
+  "tambahan_stasiun_menuju_rerata_nasional": 2
+ },
+ "Riau": {
+  "peringkat": 4,
+  "tipe": 3,
+  "jumlah_stasiun": 40,
+  "stasiun_per_100_ribu_penduduk": 0.63,
+  "stasiun_per_triliun_pdrb": 0.033,
+  "persen_stasiun_terisolasi_lebih_20_km": 42,
+  "tambahan_stasiun_menuju_rerata_nasional": 19
+ },
+ "Kepulauan Riau": {
+  "peringkat": 5,
+  "tipe": 3,
+  "jumlah_stasiun": 10,
+  "stasiun_per_100_ribu_penduduk": 0.48,
+  "stasiun_per_triliun_pdrb": 0.026,
+  "persen_stasiun_terisolasi_lebih_20_km": 20,
+  "tambahan_stasiun_menuju_rerata_nasional": 9
+ },
+ "Sulawesi Tenggara": {
+  "peringkat": 6,
+  "tipe": 3,
+  "jumlah_stasiun": 11,
+  "stasiun_per_100_ribu_penduduk": 0.42,
+  "stasiun_per_triliun_pdrb": 0.054,
+  "persen_stasiun_terisolasi_lebih_20_km": 27,
+  "tambahan_stasiun_menuju_rerata_nasional": 13
+ },
+ "Papua": {
+  "peringkat": 7,
+  "tipe": 3,
+  "jumlah_stasiun": 15,
+  "stasiun_per_100_ribu_penduduk": 0.35,
+  "stasiun_per_triliun_pdrb": 0.048,
+  "persen_stasiun_terisolasi_lebih_20_km": 20,
+  "tambahan_stasiun_menuju_rerata_nasional": 25
+ },
+ "Lampung": {
+  "peringkat": 8,
+  "tipe": 3,
+  "jumlah_stasiun": 35,
+  "stasiun_per_100_ribu_penduduk": 0.39,
+  "stasiun_per_triliun_pdrb": 0.067,
+  "persen_stasiun_terisolasi_lebih_20_km": 34,
+  "tambahan_stasiun_menuju_rerata_nasional": 47
+ },
+ "Aceh": {
+  "peringkat": 9,
+  "tipe": 2,
+  "jumlah_stasiun": 30,
+  "stasiun_per_100_ribu_penduduk": 0.57,
+  "stasiun_per_triliun_pdrb": 0.117,
+  "persen_stasiun_terisolasi_lebih_20_km": 70,
+  "tambahan_stasiun_menuju_rerata_nasional": 18
+ },
+ "Sulawesi Barat": {
+  "peringkat": 10,
+  "tipe": 2,
+  "jumlah_stasiun": 8,
+  "stasiun_per_100_ribu_penduduk": 0.56,
+  "stasiun_per_triliun_pdrb": 0.112,
+  "persen_stasiun_terisolasi_lebih_20_km": 50,
+  "tambahan_stasiun_menuju_rerata_nasional": 5
+ }
+}

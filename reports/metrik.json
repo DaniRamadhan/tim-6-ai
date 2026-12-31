@@ -1,0 +1,37 @@
+{
+  "nasional_per_100k": 0.9082029702774442,
+  "rasio_tertinggi_terendah_v2": 13.484240687679085,
+  "rasio_tertinggi_terendah_v1": 19.830945558739256,
+  "gini_v2": 0.34938580137289554,
+  "gini_v1": 0.39063278218030195,
+  "paritas_luar_vs_jawabali": 0.6190110436370223,
+  "rasio_inklusi_global": 0.0,
+  "rasio_inklusi_adaptif": 0.5446852425180599,
+  "eps_adaptif_km": {
+    "Bali-Nusa Tenggara": 31.4,
+    "Jawa": 8.1,
+    "Kalimantan": 60.0,
+    "Maluku-Papua": 60.0,
+    "Sulawesi": 60.0,
+    "Sumatera": 51.9
+  },
+  "kepentingan_permutasi": {
+    "stations_per_100k": {
+      "rata2": 0.35350319621259835,
+      "sd": 0.06786704898094069
+    },
+    "stations_per_trillion_gdp": {
+      "rata2": 0.8503447007106317,
+      "sd": 0.04874443160095605
+    }
+  },
+  "ari_tipe_v1_vs_v2": 0.8909357842447158,
+  "ari_tipe_tanpa_dki": 0.8859798052006076,
+  "irisan_top10_bila_bobot_diubah": {
+    "(2, 1, 1)": 9,
+    "(1, 2, 1)": 8,
+    "(1, 1, 2)": 8
+  },
+  "total_kekurangan_ke_rerata": 648,
+  "stasiun_terisolasi": 337
+}

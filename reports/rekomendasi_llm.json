@@ -1,0 +1,17 @@
+{
+ "model": "claude-opus-5-6 lewat Claude Code",
+ "tanggal": "2026-12-31",
+ "prompt": "prompts/rekomendasi_v1.txt",
+ "rekomendasi": {
+  "Sulawesi Tengah": "Sebanyak 61% stasiunnya terisolasi, artinya SPKLU terdekat berjarak lebih dari 20 km lewat jalan. Prioritaskan titik penghubung di antara stasiun yang sudah ada; sekitar 10 stasiun tambahan membawa provinsi ini ke rerata nasional.",
+  "Sumatera Selatan": "Provinsi ini punya 44 stasiun, atau 0,52 per 100 ribu penduduk, dan 43% di antaranya terisolasi. Dibutuhkan sekitar 33 stasiun tambahan menuju rerata nasional, sebaiknya dibagi antara pusat penduduk dan ruas antarkota.",
+  "Kalimantan Utara": "Hanya ada 5 stasiun dan 60% di antaranya terisolasi. Kebutuhan menuju rerata nasional kecil, yaitu 2 stasiun, sehingga letak dan keandalan tiap stasiun lebih menentukan daripada jumlahnya.",
+  "Riau": "Cakupannya rendah terhadap ukuran ekonominya, yaitu 0,033 stasiun per triliun PDRB. Sekitar 19 stasiun tambahan diperlukan menuju rerata nasional, dan kemitraan dengan pelaku usaha setempat layak dijajaki.",
+  "Kepulauan Riau": "Rasio terhadap PDRB adalah 0,026 stasiun per triliun, dengan 10 stasiun yang tercatat. Penambahan 9 stasiun menuju rerata nasional perlu dibagi per pulau, karena kendaraan tidak bebas berpindah antarpulau.",
+  "Sulawesi Tenggara": "Terdapat 11 stasiun atau 0,42 per 100 ribu penduduk. Sekitar 13 stasiun tambahan diperlukan menuju rerata nasional, lebih banyak dari yang ada sekarang, sehingga pembangunan bertahap lebih realistis.",
+  "Papua": "Cakupannya 0,35 stasiun per 100 ribu penduduk dengan 15 stasiun. Kebutuhan 25 stasiun menuju rerata nasional perlu didahului pengecekan permintaan kendaraan listrik dan kesiapan listrik setempat, yang tidak tersedia di data ini.",
+  "Lampung": "Provinsi ini membutuhkan 47 stasiun tambahan menuju rerata nasional, terbanyak di antara provinsi dalam daftar ini. Sebanyak 34% stasiunnya terisolasi, jadi pusat penduduk dan ruas antarkota sama-sama perlu diperhatikan.",
+  "Aceh": "Sebanyak 70% dari 30 stasiunnya terisolasi, porsi tertinggi di daftar ini. Titik pengisian di antara stasiun yang berjauhan lebih mendesak daripada penambahan di lokasi yang sudah terlayani.",
+  "Sulawesi Barat": "Ada 8 stasiun dan 50% di antaranya terisolasi. Penambahan 5 stasiun menuju rerata nasional sebaiknya diarahkan untuk memperpendek jarak antarstasiun."
+ }
+}

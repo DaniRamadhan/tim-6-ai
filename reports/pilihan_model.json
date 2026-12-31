@@ -1,0 +1,15 @@
+{
+  "dbscan_global": {
+    "eps_km": 10.0,
+    "min_samples": 8
+  },
+  "dbscan_adaptif": {
+    "adaptif": true,
+    "min_samples": 5,
+    "persentil": 80
+  },
+  "kmeans_provinsi": {
+    "k": 3
+  },
+  "seed": 42
+}

@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:07,833
+Mobil listrik makin banyak di Indonesia. Tetapi, mudahkah mengisi dayanya di semua daerah?
+
+2
+00:00:07,933 --> 00:00:17,367
+Per April 2026, 78,44 persen SPKLU berada di Jawa dan Bali.
+
+3
+00:00:17,467 --> 00:00:26,333
+SPKLU adalah stasiun pengisian kendaraan listrik umum. Pengguna di luar Jawa dan Bali paling terdampak.
+
+4
+00:00:26,433 --> 00:00:38,633
+Kami memakai data terbuka berisi 2.454 lokasi SPKLU di 34 provinsi, per 16 Juni 2026.
+
+5
+00:00:38,733 --> 00:00:47,567
+Versi lama data memuat 575 catatan ganda, sehingga angka Jakarta menggelembung 47 persen.
+
+6
+00:00:47,667 --> 00:00:57,500
+Setelah dibersihkan, Jakarta punya 4,71 stasiun per 100 ribu penduduk. Papua hanya 0,35.
+
+7
+00:00:57,600 --> 00:01:07,400
+Kami membangun dua model. K-Means mengelompokkan provinsi menurut cakupan SPKLU terhadap penduduk dan ekonominya.
+
+8
+00:01:07,500 --> 00:01:14,200
+DBSCAN mencari kumpulan stasiun yang berdekatan, dan menandai stasiun yang terpencil.
+
+9
+00:01:14,300 --> 00:01:19,833
+Dari hasilnya, kami menyusun skor prioritas untuk setiap provinsi.
+
+10
+00:01:19,933 --> 00:01:27,100
+Terakhir, model bahasa menulis rekomendasi, dan skrip kami memeriksa setiap angkanya.
+
+11
+00:01:27,200 --> 00:01:32,667
+Hasilnya, 34 provinsi terbagi menjadi tiga tipe.
+
+12
+00:01:32,767 --> 00:01:40,467
+Enam belas provinsi masuk tipe tiga. Jumlah stasiunnya belum sepadan dengan ukuran ekonominya.
+
+13
+00:01:40,567 --> 00:01:49,100
+Skor silhouette model ini 0,474. Pembanding sederhana hanya 0,097.
+
+14
+00:01:49,200 --> 00:01:55,967
+Prioritas teratas adalah Sulawesi Tengah, Sumatera Selatan, dan Kalimantan Utara.
+
+15
+00:01:56,067 --> 00:02:04,800
+Lalu kami menemukan masalah. DBSCAN dengan satu radius menghapus semua stasiun di Maluku dan Papua.
+
+16
+00:02:04,900 --> 00:02:11,367
+Skor model itu paling tinggi, tetapi wilayah yang paling tertinggal justru hilang.
+
+17
+00:02:11,467 --> 00:02:17,800
+Kami kembali memperbaiki model, dengan radius yang mengikuti kepadatan tiap pulau.
+
+18
+00:02:17,900 --> 00:02:26,533
+Kini 47 persen stasiun Maluku dan Papua masuk klaster. Lebih baik, tetapi belum setara.
+
+19
+00:02:26,633 --> 00:02:34,333
+Dalam demo, pengguna memilih provinsi dan melihat peringkat, kekurangan, serta rekomendasinya.
+
+20
+00:02:34,433 --> 00:02:40,967
+Peta klaster menunjukkan stasiun mana yang saling berdekatan dan mana yang terpencil.
+
+21
+00:02:41,067 --> 00:02:50,300
+Pengguna juga bisa mencoba simulasi. Dengan 25 stasiun tambahan, Papua berpindah dari tipe tiga ke tipe dua.
+
+22
+00:02:50,400 --> 00:02:57,567
+Data kami hanya satu titik waktu, dan belum memuat jumlah kendaraan listrik di setiap provinsi.
+
+23
+00:02:57,667 --> 00:03:03,733
+Karena itu, hasil ini adalah penapis awal, bukan penentu lokasi.
+
+24
+00:03:03,833 --> 00:03:09,700
+Pelajaran terpenting kami: skor yang tinggi tidak menjamin model yang adil.
+
+25
+00:03:09,800 --> 00:03:16,800
+Kode, laporan, dan poster tersedia di repositori kami. Terima kasih.

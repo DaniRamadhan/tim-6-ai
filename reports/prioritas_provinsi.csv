@@ -1,0 +1,35 @@
+province_name,pulau,tipe,n_stations,population_sp2020,stations_per_100k,stations_per_trillion_gdp,porsi_terisolasi,kekurangan_ke_rerata,skor_prioritas,peringkat_prioritas
+Sulawesi Tengah,Sulawesi,3,18,2985734,0.603,0.043,0.6111,10,0.8431,1
+Sumatera Selatan,Sumatera,3,44,8467432,0.52,0.061,0.4318,33,0.7843,2
+Kalimantan Utara,Kalimantan,3,5,701814,0.712,0.032,0.6,2,0.75,3
+Riau,Sumatera,3,40,6394087,0.626,0.033,0.425,19,0.7451,4
+Kepulauan Riau,Sumatera,3,10,2064564,0.484,0.026,0.2,9,0.7304,5
+Sulawesi Tenggara,Sulawesi,3,11,2624875,0.419,0.054,0.2727,13,0.7255,6
+Papua,Maluku-Papua,3,15,4303707,0.349,0.048,0.2,25,0.7206,7
+Lampung,Sumatera,3,35,9007848,0.389,0.067,0.3429,47,0.7157,8
+Aceh,Sumatera,2,30,5274871,0.569,0.117,0.7,18,0.701,9
+Sulawesi Barat,Sulawesi,2,8,1419229,0.564,0.112,0.5,5,0.6912,10
+Kalimantan Tengah,Kalimantan,3,18,2669969,0.674,0.075,0.7778,7,0.6863,11
+Maluku Utara,Maluku-Papua,3,8,1282937,0.624,0.06,0.375,4,0.6618,12
+Jawa Timur,Jawa,3,198,40665696,0.487,0.058,0.101,172,0.6373,13
+Bengkulu,Sumatera,2,13,2010670,0.647,0.116,0.5385,6,0.6275,14
+Jambi,Sumatera,3,23,3548228,0.648,0.066,0.3913,10,0.6127,15
+Sulawesi Selatan,Sulawesi,3,54,9073509,0.595,0.072,0.2778,29,0.5833,16
+Nusa Tenggara Timur,Bali-Nusa Tenggara,2,29,5325566,0.545,0.195,0.4483,20,0.5686,17
+Sumatera Utara,Sumatera,3,90,14799361,0.608,0.073,0.2444,45,0.5294,18
+Kalimantan Selatan,Kalimantan,2,29,4073584,0.712,0.095,0.4138,8,0.5245,19
+Jawa Tengah,Jawa,2,197,36516035,0.539,0.101,0.0558,135,0.4902,20
+Papua Barat,Maluku-Papua,3,8,1134068,0.705,0.066,0.125,3,0.4461,21
+Gorontalo,Sulawesi,2,8,1171681,0.683,0.136,0.375,3,0.4363,22
+Maluku,Maluku-Papua,2,14,1848923,0.757,0.211,0.5,3,0.4265,23
+Kalimantan Timur,Kalimantan,3,55,3766039,1.46,0.062,0.2364,0,0.402,24
+Kalimantan Barat,Kalimantan,2,49,5414390,0.905,0.149,0.4082,1,0.3775,25
+Sulawesi Utara,Sulawesi,2,24,2621923,0.915,0.117,0.3333,0,0.3676,26
+Nusa Tenggara Barat,Bali-Nusa Tenggara,2,36,5320092,0.677,0.187,0.2778,13,0.3578,27
+Kepulauan Bangka Belitung,Sumatera,1,28,1455678,1.924,0.24,0.4643,0,0.3235,28
+Sumatera Barat,Sumatera,2,64,5534472,1.156,0.182,0.2969,0,0.2843,29
+DI Yogyakarta,Jawa,2,28,3668719,0.763,0.135,0.0714,6,0.2647,30
+Jawa Barat,Jawa,2,437,48274162,0.905,0.144,0.0343,2,0.2108,31
+DKI Jakarta,Jawa,1,497,10562088,4.706,0.127,0.0,0,0.1373,32
+Banten,Jawa,1,226,11904562,1.898,0.241,0.0133,0,0.0784,33
+Bali,Bali-Nusa Tenggara,1,105,4317404,2.432,0.324,0.019,0,0.0588,34

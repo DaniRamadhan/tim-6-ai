@@ -1,0 +1,5 @@
+radius,min_samples,n_klaster,porsi_noise,silhouette,inklusi_terendah,inklusi_tertinggi,rasio_inklusi,inklusi_maluku_papua
+global,8,30,0.3631,0.7314,0.0,0.7922,0.0,0.0
+global,5,56,0.2795,0.6737,0.1556,0.8686,0.1791,0.1556
+per pulau,8,39,0.183,0.6937,0.2,0.8594,0.2327,0.2
+per pulau,5,52,0.1793,0.642,0.4667,0.8568,0.5447,0.4667

@@ -36,6 +36,7 @@ python -m venv .venv
 pip install -r requirements.txt
 python -m src.train               # latih semua model, sekitar 40 detik
 python -m src.evaluate            # metrik, fairness, grafik
+python -m src.ablasi              # pengaruh tiap perubahan DBSCAN
 python -m unittest discover tests
 python -m src.run_notebooks       # jalankan ulang ketiga notebook
 streamlit run app/app.py          # demo
@@ -54,7 +55,7 @@ Data siap pakai sudah ada di `data/processed`. Untuk membangunnya ulang dari Men
 
 - Potret satu waktu (16 Juni 2026), struktur 34 provinsi lama.
 - ESDM mencatat 5.037 SPKLU per April 2026 dengan 78,44% di Jawa-Bali; dataset ini memuat 2.454 lokasi dengan 68,8% di Jawa-Bali. Cara hitung keduanya berbeda, jadi angkanya tidak bisa disandingkan langsung.
-- Tidak ada data jumlah kendaraan listrik per provinsi. Skor prioritas mengukur kekurangan cakupan, bukan permintaan.
+- Jakarta punya sekitar 60% kendaraan listrik nasional (Korlantas, dikutip Kompas.com 30 September 2026), tetapi 20% stasiun di data ini. Data lengkap per provinsi tidak tersedia. Skor prioritas mengukur kekurangan cakupan, bukan permintaan.
 
 ## Data dan lisensi
 

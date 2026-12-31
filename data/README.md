@@ -21,7 +21,7 @@ Data asal: petaspklu.id, diambil pembuat dataset pada 16 Juni 2026. Diunduh kelo
 ## processed/provinces.csv (34 baris)
 
 Penduduk SP2020, PDRB nominal 2025 (Rp miliar), jumlah stasiun/charger/konektor, daya terpasang, dan rasio cakupan.
-Akhiran `_v1` = angka dari dataset versi 1. PDRB berasal dari kompilasi sekunder menurut pembuat dataset,
-jadi cocokkan dengan tabel BPS sebelum dikutip sebagai angka resmi.
+Akhiran `_v1` = angka dari dataset versi 1. PDRB di dataset berasal dari kompilasi sekunder, dan sudah
+dicocokkan dengan tabel BPS (31 Desember 2026); selisihnya hanya pembulatan. Angka BPS 2025 bertanda sangat sementara (**).
 
 `raw/` tidak di-commit; unduh dengan `python -m src.prepare_data`.

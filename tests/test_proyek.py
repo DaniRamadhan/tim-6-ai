@@ -42,6 +42,13 @@ class TesProyek(unittest.TestCase):
         tipe = pd.read_csv(REPORTS / "prioritas_provinsi.csv").set_index("province_name").tipe
         self.assertEqual(pd.crosstab(t, tipe.reindex(t.index)).gt(0).sum().sum(), 3)
 
+    def test_ablasi_cocok_dengan_eksperimen(self):
+        a = pd.read_csv(REPORTS / "ablasi_dbscan.csv").set_index(["radius", "min_samples"]).silhouette
+        e = pd.read_csv(REPORTS / "eksperimen_spasial.csv")
+        g = e[(e.model == "dbscan_global") & (e.eps_km == 10) & (e.min_samples == 8)].silhouette.iloc[0]
+        p = e[(e.model == "dbscan_adaptif") & (e.persentil == 80) & (e.min_samples == 5)].silhouette.iloc[0]
+        self.assertEqual((a["global", 8], a["per pulau", 5]), (g, p))
+
     def test_rekomendasi_llm(self):
         f = fakta()
         self.assertEqual(cek(json.loads(JAWABAN.read_text(encoding="utf-8"))["rekomendasi"], f), {})
